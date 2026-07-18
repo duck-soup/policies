@@ -1,124 +1,150 @@
-# Privacy Policy
+# Privacy Policy for Conscio
 
-**Last updated:** [DATE]
-
-This Privacy Policy explains how [APP NAME] ("the app", "we", "us", or "our") handles your information. [APP NAME] is provided by [DEVELOPER / YOUR NAME], based in the United Kingdom.
-
-We take your privacy seriously and have designed [APP NAME] to collect as little personal data as possible. This policy describes what we collect, why, and the rights you have under UK data protection law (the UK GDPR and the Data Protection Act 2018).
-
-If you have any questions, contact us at **[CONTACT EMAIL]**.
+**Last updated:** 18 July 2026
+**Applies to:** Conscio for iPhone and Apple Watch
 
 ---
 
-## 1. Information we collect
+## The short version
 
-### Information stored on your device
-
-[APP NAME] stores the information you enter — such as [DESCRIBE: e.g. your habits, entries, logs, settings] — locally on your device. This data stays on your device unless you choose to enable iCloud sync (see below).
-
-### iCloud sync (optional)
-
-If you are signed in to iCloud and have iCloud enabled, your [APP NAME] data may be synced across your devices using Apple's iCloud / CloudKit service. When this happens:
-
-- Your data is stored in **your own iCloud account**, not on our servers.
-- We do **not** have access to the contents of your iCloud data.
-- This sync is governed by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
-
-### Diagnostics and analytics
-
-[CHOOSE ONE — DELETE THE OTHER:]
-
-**Option A (no analytics):** We do not collect any analytics or usage data. We do not track you.
-
-**Option B (if you use analytics/crash reporting, e.g. Apple's built-in tools or a third party):** With your consent, we may collect anonymised diagnostic and crash information through [NAME THE SERVICE, e.g. Apple App Analytics] to help us fix bugs and improve the app. This data does not identify you personally.
-
-### Health data (only if applicable)
-
-[INCLUDE THIS SECTION ONLY IF YOUR APP USES HEALTHKIT OR HANDLES HEALTH INFORMATION — OTHERWISE DELETE IT:]
-
-[APP NAME] may read from or write to Apple Health (HealthKit) with your explicit permission. Health data is treated as special category data under UK GDPR and is handled with additional care. This data is processed on your device and is never sold, shared, or used for advertising. You can revoke Health access at any time in your iPhone's Settings.
-
-### Information we do **not** collect
-
-We do not collect your name, email, contacts, location, or advertising identifiers unless explicitly stated above. We do not sell your data. We do not use your data for advertising.
+Conscio does not collect your data. There are no analytics, no advertising, no
+trackers, and no servers of our own. Everything you enter — your habits, check-ins,
+reminders, and profile — stays on your device and, if you choose, in your own
+private iCloud account. We cannot see any of it.
 
 ---
 
-## 2. How we use your information
+## Who we are
 
-We use the information described above only to:
+Conscio ("the app") is developed by **Roberto Scalas** ("we", "us").
 
-- Provide the core functionality of the app.
-- Sync your data across your devices (if you enable iCloud).
-- Diagnose and fix technical problems and improve the app [only if using analytics].
-
----
-
-## 3. Legal basis for processing (UK GDPR)
-
-Where we process your personal data, we rely on the following legal bases:
-
-- **Performance of a contract** — to provide the app's core features you have requested.
-- **Consent** — for optional features such as analytics or Health access, which you can withdraw at any time.
-- **Legitimate interests** — to maintain the security and reliability of the app, where this does not override your rights.
+If you have questions about this policy or your privacy, contact us at
+**scalas.roberto@gmail.com**.
 
 ---
 
-## 4. Data storage and retention
+## Information you provide
 
-Your data is stored on your device and, if enabled, in your iCloud account. We retain data only for as long as you keep the app installed. You can delete your data at any time by [DESCRIBE: e.g. deleting individual entries, or removing the app]. Deleting the app removes the data stored on your device; iCloud data can be managed through your device's iCloud settings.
+You may enter the following into Conscio. This information is created by you, for
+you, and is stored on your device:
 
----
+- **Habits** — names, descriptions, icons, colours, schedules, and start dates
+- **Check-ins** — the days on which you mark a habit complete
+- **Reminders** — optional times you choose for local notifications
+- **Profile** — an optional display name, emoji, headline, motivation note, and
+  profile photo
 
-## 5. Sharing your information
+Providing this information is entirely optional and is what makes the app work.
 
-We do not sell, rent, or trade your personal data. We do not share your data with third parties for marketing.
+## Information we collect
 
-We may share limited information only where required:
+**None.**
 
-- **Apple** — as part of iCloud sync and App Store operations, governed by Apple's own privacy policy.
-- **Legal obligations** — if required to do so by law or valid legal process.
+We do not operate servers and the app contains no analytics, telemetry, crash
+reporting, advertising, or tracking software. Specifically, Conscio does **not**:
 
----
-
-## 6. Your rights
-
-Under UK data protection law, you have the right to:
-
-- Access the personal data we hold about you.
-- Request correction of inaccurate data.
-- Request deletion of your data.
-- Object to or restrict how your data is processed.
-- Withdraw consent at any time where processing is based on consent.
-
-Because most of your data is stored locally on your device or in your own iCloud account, you can exercise many of these rights directly within the app or your device settings. For anything else, contact us at **[CONTACT EMAIL]**.
-
-You also have the right to lodge a complaint with the UK's supervisory authority, the Information Commissioner's Office (ICO), at [ico.org.uk](https://ico.org.uk).
+- Collect or transmit personal information to us or any third party
+- Use advertising identifiers (IDFA) or track you across apps or websites
+- Include any third-party SDKs, ad networks, or analytics frameworks
+- Create an account or require you to sign up
+- Sell, rent, or share your information with anyone
 
 ---
 
-## 7. Children's privacy
+## How your information is stored
 
-[APP NAME] is not directed at children under the age of 13, and we do not knowingly collect personal data from children. [ADJUST IF YOUR APP IS AIMED AT OR SUITABLE FOR CHILDREN — this changes your obligations.]
+### On your device
+
+Your habits and settings are stored locally on your device using Apple's SwiftData
+framework. A small summary of today's progress is also written to a private,
+app-specific shared container so that the Home Screen widget, the Apple Watch app,
+and Watch complications can display your progress. This container is accessible
+only to Conscio on your own devices.
+
+### iCloud sync
+
+If you are signed in to iCloud, your habits and check-ins sync between your devices
+through Apple's **CloudKit private database**. This data lives in your personal
+iCloud account, is encrypted in transit and at rest by Apple, and **is not
+accessible to us**. Its handling is governed by
+[Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+
+You can turn iCloud sync off at any time in iOS **Settings → [your name] → iCloud**.
 
 ---
 
-## 8. Security
+## On-device coaching (Apple Intelligence)
 
-We rely on the security features built into Apple's platforms, including on-device storage protections and iCloud encryption, to keep your data safe. No method of storage or transmission is completely secure, but we take reasonable steps to protect your information.
+On supported devices, Conscio generates short encouragement and suggestions using
+Apple Intelligence's on-device foundation models.
+
+This processing happens **entirely on your device**. Your habit data is not sent to
+us, to Apple, or to any external service to generate these messages. Where Apple
+Intelligence is unavailable, the app falls back to built-in messages written in
+advance — no processing of any kind occurs.
 
 ---
 
-## 9. Changes to this policy
+## Device permissions
 
-We may update this Privacy Policy from time to time. When we do, we will revise the "Last updated" date at the top of this page. Significant changes will be communicated within the app where appropriate.
+Conscio asks for permission only when a feature needs it. You can decline, or
+change your mind later in iOS Settings.
+
+| Permission | Why | If you decline |
+|---|---|---|
+| **Notifications** | To deliver reminders at times you set. Reminders are scheduled locally on your device; no reminder data leaves it. | Reminders won't appear. Everything else works. |
+| **Photos** | Only if you choose to set a profile picture. The image you pick is stored with your app data. We never access your photo library beyond the image you explicitly select. | You can still use an emoji or initials for your profile. |
 
 ---
 
-## 10. Contact us
+## Your rights and choices
 
-If you have any questions about this Privacy Policy or how your data is handled, contact us at:
+Because your data stays on your device and in your private iCloud, you remain in
+control of it at all times:
 
-**[DEVELOPER / YOUR NAME]**
-Email: **[CONTACT EMAIL]**
-[OPTIONAL: WEBSITE URL]
+- **View or edit** — all of your data is visible and editable in the app
+- **Delete individual habits** — open a habit's detail screen and choose delete
+- **Delete everything** — deleting the app removes its local data from that device.
+  To remove synced data, also delete Conscio's data in iOS **Settings → [your name]
+  → iCloud → Manage Account Storage**
+- **Stop syncing** — disable iCloud for Conscio in iOS Settings
+
+If you are in the EEA, UK, or California, data protection laws grant you rights of
+access, correction, deletion, and portability. Because we never receive or hold
+your personal data, there is nothing for us to retrieve or erase on your behalf —
+these actions are performed directly by you on your own devices, as described above.
+
+---
+
+## Data retention
+
+We retain nothing, because we receive nothing. Your data persists on your device
+and in your iCloud account for as long as you choose to keep it.
+
+---
+
+## Children's privacy
+
+Conscio is not directed at children under 13, and we do not knowingly collect
+information from anyone. Since the app collects no data at all, no personal
+information from children is ever gathered.
+
+---
+
+## Changes to this policy
+
+If this policy changes, we will update this page and revise the "Last updated"
+date above. Material changes will be noted in the app's release notes.
+
+---
+
+## Contact
+
+Questions, concerns, or requests about privacy:
+
+**scalas.roberto@gmail.com**
+
+---
+
+<sub>This document describes Conscio's actual data handling as implemented. It is
+provided for transparency and is not legal advice.</sub>
