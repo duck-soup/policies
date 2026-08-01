@@ -2,7 +2,7 @@
 
 Questions, bugs, or feedback? We're happy to help.
 
-**Email:** [scalas.roberto@gmail.com](mailto:scalas.roberto@gmail.com)
+**Email:** [support@plainworkslabs.com](mailto:support@plainworkslabs.com])
 
 We usually reply within a couple of days. If you're reporting a bug, it helps to
 include your device model, iOS version, and what you were doing when it happened.
@@ -165,5 +165,5 @@ servers of ours. See the [Privacy Policy](PRIVACY.md) for full details.
 
 ## Still stuck?
 
-Email [scalas.roberto@gmail.com](mailto:scalas.roberto@gmail.com) and we'll get
+Email [support@plainworkslabs.com]](mailto:support@plainworkslabs.com]) and we'll get
 back to you.
