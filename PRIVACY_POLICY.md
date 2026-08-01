@@ -16,10 +16,10 @@ private iCloud account. We cannot see any of it.
 
 ## Who we are
 
-Conscio ("the app") is developed by **Roberto Scalas** ("we", "us").
+Conscio ("the app") is developed by **Plain Works Labs LTD** ("we", "us").
 
 If you have questions about this policy or your privacy, contact us at
-**scalas.roberto@gmail.com**.
+**support@plainworkslabs.com**.
 
 ---
 
@@ -142,7 +142,7 @@ date above. Material changes will be noted in the app's release notes.
 
 Questions, concerns, or requests about privacy:
 
-**scalas.roberto@gmail.com**
+**support@plainworkslabs.com]**
 
 ---
 
